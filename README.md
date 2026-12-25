@@ -30,7 +30,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [GitHub repository URL](https://github.com/DA-IsaacUdofia/blog-preview-card)
-- Live Site URL: [Live site URL](https://da-isaacudofia.github.io/blog-preview-card)
+- Live Site URL: [Live site URL](https://da-isaacudofia.github.io/blog-preview-card/)
 
 ## My process
 
