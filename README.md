@@ -29,8 +29,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub repository URL](https://github.com/DA-IsaacUdofia/frontendmentor)
-- Live Site URL: [Live site URL](https://da-isaacudofia.github.io/frontendmentor/blog-preview-card-main/blog-preview-card-main)
+- Solution URL: [GitHub repository URL](https://github.com/DA-IsaacUdofia/blog-preview-card)
+- Live Site URL: [Live site URL](https://da-isaacudofia.github.io/blog-preview-card)
 
 ## My process
 
